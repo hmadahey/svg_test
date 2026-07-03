@@ -1,0 +1,39 @@
+<svg width="2434" height="450" viewBox="0 0 2434 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_683_5)">
+<rect width="2434" height="450" fill="#F0D1BA"/>
+<rect width="2434" height="450" fill="url(#paint0_radial_683_5)"/>
+<circle cx="1281.67" cy="627.962" r="207.864" stroke="#FBFBFB"/>
+<circle cx="1281.67" cy="627.961" r="259.811" stroke="#FBFBFB"/>
+<circle cx="1281.09" cy="628.539" r="308.872" stroke="#FBFBFB"/>
+<circle cx="1281.09" cy="628.539" r="356.202" stroke="#FBFBFB"/>
+<circle cx="1281.09" cy="628.539" r="405.84" stroke="#FBFBFB"/>
+<circle cx="1281.09" cy="628.539" r="457.786" stroke="#FBFBFB"/>
+<circle cx="1281.67" cy="627.962" r="509.156" stroke="#FBFBFB"/>
+<circle cx="1281.09" cy="628.539" r="558.217" stroke="#FBFBFB"/>
+<circle cx="1281.67" cy="627.961" r="603.815" stroke="#FBFBFB"/>
+<circle cx="1281.09" cy="628.539" r="654.03" stroke="#FBFBFB"/>
+<circle cx="1281.09" cy="628.539" r="710.594" stroke="#FBFBFB"/>
+<circle cx="2551.48" cy="-175.483" r="207.864" stroke="#FBFBFB"/>
+<circle cx="2551.48" cy="-175.483" r="259.811" stroke="#FBFBFB"/>
+<circle cx="2550.91" cy="-174.906" r="308.872" stroke="#FBFBFB"/>
+<circle cx="2550.91" cy="-174.906" r="356.202" stroke="#FBFBFB"/>
+<circle cx="2550.91" cy="-174.906" r="405.84" stroke="#FBFBFB"/>
+<circle cx="2550.91" cy="-174.906" r="457.786" stroke="#FBFBFB"/>
+<circle cx="2551.48" cy="-175.483" r="509.156" stroke="#FBFBFB"/>
+<circle cx="2550.91" cy="-174.906" r="558.217" stroke="#FBFBFB"/>
+<circle cx="2551.48" cy="-175.483" r="603.815" stroke="#FBFBFB"/>
+<circle cx="2550.91" cy="-174.906" r="654.03" stroke="#FBFBFB"/>
+<circle cx="2550.91" cy="-174.906" r="710.594" stroke="#FBFBFB"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_683_5" cx="0" cy="0" r="1" gradientTransform="matrix(1474.01 -5.06136 5.45326 868.547 1244.46 455.061)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF703C"/>
+<stop offset="0.3676" stop-color="#FCB569"/>
+<stop offset="0.713033" stop-color="#EFD4C2"/>
+<stop offset="1" stop-color="#AFBADA"/>
+</radialGradient>
+<clipPath id="clip0_683_5">
+<rect width="2434" height="450" fill="white"/>
+</clipPath>
+</defs>
+</svg>
